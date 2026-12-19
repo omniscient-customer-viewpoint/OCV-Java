@@ -65,7 +65,7 @@ Java 17이 필요합니다.
 
 ### 강한준
 
-식당 목록과 상세 화면, 후기 작성 화면, 후기 불러오기와 기록 저장, 지도의 가게 카드에 내 후기를 보여 주는 아이디어 제안, 화면 문구와 디자인
+식당 목록과 상세 화면, 후기 작성 화면, 후기 불러오기와 기록 저장, 지도의 가게 카드에 내 후기를 보여 주는 기능 제안과 초기 코드 구현, 화면 문구와 디자인
 
 | 구분 | 파일 |
 |---|---|
@@ -129,5 +129,5 @@ Java 17이 필요합니다.
 
 - 글꼴: Pretendard (SIL Open Font License 1.1). `fonts/Pretendard-LICENSE.txt`
 - 식당 사진: Unsplash (Unsplash License). `icons/CREDITS.txt`
-- 아이콘: Thiings (출처 표시, 비상업적 사용 조건으로 학교 과제에 사용). `icons/CREDITS.txt`
+- 아이콘과 음식 일러스트: ChatGPT로 만든 그림. `icons/CREDITS.txt`
 - 효과음: Pixabay 효과음을 바탕으로 편집 (Pixabay Content License)
