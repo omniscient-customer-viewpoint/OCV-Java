@@ -4,6 +4,7 @@
 내가 특히 꺼리는 점이 그 식당에 없는지 마지막으로 확인하는 앱입니다.
 
 한성대학교 앞 식당을 담은 Java Swing 데스크톱 앱입니다.
+한성대학교 수업의 팀 프로젝트(학교 과제)로 만들었습니다.
 
 ## 주요 기능
 
@@ -128,5 +129,5 @@ Java 17이 필요합니다.
 
 - 글꼴: Pretendard (SIL Open Font License 1.1). `fonts/Pretendard-LICENSE.txt`
 - 식당 사진: Unsplash (Unsplash License). `icons/CREDITS.txt`
-- 아이콘: Thiings (출처 표시, 비상업적 사용). `icons/CREDITS.txt`
+- 아이콘: Thiings (출처 표시, 비상업적 사용 조건으로 학교 과제에 사용). `icons/CREDITS.txt`
 - 효과음: Pixabay 효과음을 바탕으로 편집 (Pixabay Content License)
