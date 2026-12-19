@@ -13,24 +13,11 @@ food_gimbap.jpg  김밥(한결 김밥)  https://images.unsplash.com/photo-170974
 food_burger.jpg  버거(버거 스테이션)  https://images.unsplash.com/photo-1607013251379-e6eecfffe234
 food_bibimbap.jpg  비빔밥(소담 비빔밥)  https://images.unsplash.com/photo-1774428755031-0991c8901f08
 
-아이콘 출처: Thiings (https://www.thiings.co)
-이용 조건: 출처 표시, 비상업적 사용 (학교 과제용)
-변경: 투명 여백을 잘라 정사각형으로 맞추고 크기를 줄임
+아이콘과 음식 일러스트 출처: ChatGPT로 만든 그림
 
-  clock.png  https://www.thiings.co/things/alarm-clock
-  wallet.png  https://www.thiings.co/things/wallet
-  spray.png  https://www.thiings.co/things/spray-bottle
-  megaphone.png  https://www.thiings.co/things/megaphone
-  chair.png  https://www.thiings.co/things/chair
-  bowl.png  https://www.thiings.co/things/chinese-bowl
-  rider.png  https://www.thiings.co/things/delivery-rider
-  snowflake.png  https://www.thiings.co/things/snowflake
-  crushedbox.png  https://www.thiings.co/things/crushed-cardboard-box
-  receipt.png  https://www.thiings.co/things/receipt
-  mappin.png  https://www.thiings.co/things/map-pin
-  calendar.png  https://www.thiings.co/things/calendar
-  thumbdown.png  https://www.thiings.co/things/thumbs-down
-  bell.png  https://www.thiings.co/things/service-bell
-  bulb.png  https://www.thiings.co/things/lightbulb
-  store.png  https://www.thiings.co/things/shop
-  profile.png  https://www.thiings.co/things/girl
+  review-atlas.png  후기 항목 아이콘 모음
+  service-cleanliness.png  서비스·위생 아이콘
+  noise.png  소음 아이콘
+  taste.png  맛 아이콘
+  portion.png  음식량 아이콘
+  food-atlas.png  음식 일러스트 30종
